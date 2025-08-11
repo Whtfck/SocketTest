@@ -22,6 +22,35 @@
 go run .
 ```
 
+linux可能需要安装以下依赖
+```shell
+apt-get install -y pkg-config
+```
+以及
+```shell
+apt-get update && apt-get install -y \
+    pkg-config \
+    libx11-dev \
+    libx11-xcb-dev \
+    libxkbcommon-dev \
+    libxkbcommon-x11-dev \
+    libxcursor-dev \
+    libxfixes-dev \
+    libxrender-dev \
+    libxi-dev \
+    libxext-dev \
+    libxinerama-dev \
+    libxrandr-dev \
+    libgl1-mesa-dev \
+    libgles2-mesa-dev \
+    libegl1-mesa-dev \
+    libwayland-dev \
+    libwayland-egl1 \
+    libudev-dev \
+    libasound2-dev
+```
+Ubuntu云服务器安装上述依赖后可以正常编译和运行，但需要通过X11转发界面
+
 截图
 ![](./screenshots/main_ui.png)
 
